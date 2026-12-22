@@ -1,48 +1,29 @@
-# otel-web-sayfası-
-# 🏨 Ilhan Hotel - Gelişmiş Web Otel Projesi
+# İlhan Hotel Kapadokya
 
-Bu proje, modern bir otel işletmesinin dijital ihtiyaçlarını karşılamak amacıyla geliştirilmiş, kullanıcı dostu ve responsive (mobil uyumlu) bir web sitesi çalışmasıdır. Kullanıcıların otel hakkında bilgi almasını, odaları incelemesini ve pratik bir şekilde rezervasyon formu doldurabilmesini hedefler.
+Kapadokya temalı, kurgusal bir butik otel için hazırlanmış 5 sayfalık, mobil uyumlu tanıtım sitesi. Web Programlama I dersi projesidir.
 
-Anlaşılır kod yapısı, SEO uyumlu etiketleri ve şık arayüz tasarımıyla bir Yönetim Bilişim Sistemleri (YBS) projesi olarak geliştirilmiştir.
+![İlhan Hotel](Ilhan_Yigit_Kocadere_otel_web/assets/images/hero-cappadocia-ilhan-hotel.webp)
 
----
+## Özellikler
 
-## 🚀 Öne Çıkan Özellikler
+- Kapasite ve fiyata göre oda filtreleme
+- Alan ve tarih kontrolü yapan rezervasyon formu (demo, veri bir sunucuya gönderilmez)
+- Büyütülebilir fotoğraf galerisi
+- Mobilde hamburger menü, tablet ve telefon düzenleri
+- Klavye ve ekran okuyucu için erişilebilirlik düzenlemeleri
 
-- **Responsive Tasarım:** Mobil, tablet ve masaüstü cihazlarla tam uyumlu, esnek arayüz (Flexbox & Grid altyapısı).
-- **Dinamik Rezervasyon Formu:** Kullanıcıların konaklama tarihlerini, kişi sayısını ve oda tipini seçebileceği interaktif `rezervasyon.html` sayfası.
-- **Detaylı Oda Kategorileri:** Standart, Deluxe ve Suite oda seçenekleri için özel kart tasarımları, fiyatlandırma ve özellik listeleri.
-- **Zengin Galeri:** Otel odalarını, restoranı ve sosyal alanları sergileyen optimize edilmiş görsel galeri alanı.
-- **Modern UI/UX:** Kullanıcı deneyimini artıran akıcı geçiş efektleri, modern butonlar ve okunaklı tipografi.
+## Sayfalar
 
----
+`index.html` ana sayfa, `odalar.html` odalar, `rezervasyon.html` rezervasyon, `galeri.html` galeri, `hakkimizda.html` kurumsal bilgiler
 
-## 🛠️ Kullanılan Teknolojiler
+## Çalıştırma
 
-Projenin ön yüz (Frontend) geliştirmesinde modern web standartları kullanılmıştır:
+Kurulum gerekmez. `Ilhan_Yigit_Kocadere_otel_web/index.html` dosyasını tarayıcıda aç.
 
-- **HTML5:** Semantik ve SEO dostu sayfa yapısı.
-- **CSS3:** Özelleştirilmiş renk paleti, modern buton tasarımları, gölgelendirmeler ve responsive medya sorguları (Media Queries).
-- **JavaScript (ES6+):** Form kontrolleri, interaktif elementler ve kullanıcı etkileşimleri.
+## Teknolojiler
 
----
+HTML5, CSS3 (Grid, Flexbox), JavaScript
 
-## 📂 Proje Yapısı (Klasör Ağacı)
+## Geliştirici
 
-```text
-Ilhan_Yigit_Kocadere_otel_web/
-│
-├── index.html          # Ana Sayfa (Giriş, Öne Çıkanlar, Genel Bakış)
-├── odalar.html         # Oda Tipleri ve Detaylı Özellikler
-├── galeri.html         # Otel İçi ve Dışından Görseller
-├── hakkimizda.html     # Otel Tarihçesi, Vizyon & Misyon
-├── rezervasyon.html    # İnteraktif Rezervasyon ve İletişim Formu
-│
-├── css/
-│   └── style.css       # Projenin Tüm Stil ve Tasarım Kodları
-│
-├── js/
-│   └── main.js         # Dinamik İşlevler ve Form Kontrolleri
-│
-└── assets/
-    └── images/         # Odalar, Logolar ve Arka Plan Görselleri
+İlhan Yiğit Kocadere, Kapadokya Üniversitesi, Yönetim Bilişim Sistemleri
